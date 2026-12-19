@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Semáforo de Mercado Global · 12 Dec 2026 22:58</title>
+<title>Semáforo de Mercado Global · 19 Dec 2026 13:00</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f9f9f7;color:#1a1a1a;padding:24px 20px;max-width:980px;margin:0 auto}
 .top{display:flex;align-items:center;gap:16px;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid #e5e5e0}
-.sig{width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;flex-shrink:0;background:#A32D2D}
+.sig{width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;flex-shrink:0;background:#854F0B}
 .top-info{flex:1}
 h1{font-size:18px;font-weight:600;margin-bottom:2px}
 .sub{font-size:11px;color:#888780;margin-bottom:5px}
-.verdict{font-size:13px;font-weight:500;color:#A32D2D}
+.verdict{font-size:13px;font-weight:500;color:#854F0B}
 .snum{font-size:28px;font-weight:600;color:#1a1a1a;line-height:1;text-align:right}
 .slbl{font-size:10px;color:#888780;text-align:right;margin-top:1px}
 .bar-bg{height:9px;background:#e5e5e0;border-radius:5px;overflow:hidden;margin-bottom:4px}
-.bar-fill{height:100%;border-radius:5px;width:26%;background:#A32D2D}
+.bar-fill{height:100%;border-radius:5px;width:50%;background:#BA7517}
 .bar-lbls{display:flex;justify-content:space-between;font-size:10px;color:#888780;margin-bottom:1rem}
 .mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:1rem}
 .mc{background:#f3f4f6;border-radius:8px;padding:8px 10px;text-align:center}
@@ -45,14 +45,14 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
 </head>
 <body>
 <div class="top">
-  <div class="sig">🔴</div>
+  <div class="sig">🟡</div>
   <div class="top-info">
     <h1>Semáforo de mercado global</h1>
-    <div class="sub">Actualizado el 12 Dec 2026 22:58 · Yahoo Finance + FRED + Fear&Greed · 6 capas · 22 indicadores · horizonte 1-3 meses</div>
-    <div class="verdict">ROJO — Riesgo OFF — rotar a bonos / liquidez</div>
+    <div class="sub">Actualizado el 19 Dec 2026 13:00 · Yahoo Finance + FRED + Fear&Greed · 6 capas · 20 indicadores · horizonte 1-3 meses</div>
+    <div class="verdict">AMARILLO — Cautela táctica — reducir exposición al 50-70%</div>
   </div>
   <div>
-    <div class="snum">2.6</div>
+    <div class="snum">5.0</div>
     <div class="slbl">/ 10</div>
   </div>
 </div>
@@ -65,42 +65,42 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
 </div>
 
 <div class="mgrid">
-  <div class="mc"><div class="mv" style="color:#3B6D11">3</div><div class="ml">Verdes</div></div>
-  <div class="mc"><div class="mv" style="color:#854F0B">7</div><div class="ml">Amarillos</div></div>
-  <div class="mc"><div class="mv" style="color:#A32D2D">11</div><div class="ml">Rojos</div></div>
+  <div class="mc"><div class="mv" style="color:#3B6D11">6</div><div class="ml">Verdes</div></div>
+  <div class="mc"><div class="mv" style="color:#854F0B">8</div><div class="ml">Amarillos</div></div>
+  <div class="mc"><div class="mv" style="color:#A32D2D">5</div><div class="ml">Rojos</div></div>
   <div class="mc"><div class="mv" style="color:#3B6D11">1</div><div class="ml">Neutros</div></div>
 </div>
 
 <div class="badge">✦ 100% gratuito · sin API key · actualización automática cada sábado</div>
-<div class="canary">⚠ <strong>Canarios en alerta:</strong> TIP Keller negativo · VWO cayendo</div>
+<div class="canary">⚠ <strong>Canarios en alerta:</strong> TIP Keller negativo</div>
 
 <div class="layers">
   <div class="lcard">
     <div class="lhdr">
       <span class="ltitle">Tendencia primaria</span>
-      <span class="lbadge" style="background:#FCEBEB;color:#791F1F">Rojo</span>
+      <span class="lbadge" style="background:#FAEEDA;color:#633806">Amarillo</span>
     </div>
     
         <div class="irow" onclick="tog('sma200')">
-          <div class="dot" style="background:#A32D2D"></div>
+          <div class="dot" style="background:#BA7517"></div>
           <span class="iname">SMA 200 S&P 500</span>
-          <span class="ival">SPX 7066 vs SMA200 7374 (-4.2%)</span>
+          <span class="ival">SPX 7301 vs SMA200 7379 (-1.1%)</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×3</span>
         </div>
         <div class="det" id="det-sma200">SPX vs media 200 sesiones. >+2% verde, ±2% amarillo, <-2% rojo. El filtro de tendencia más robusto del sistema.</div>
         <div class="irow" onclick="tog('mom13612')">
-          <div class="dot" style="background:#A32D2D"></div>
+          <div class="dot" style="background:#BA7517"></div>
           <span class="iname">Momentum 13612U SPY</span>
-          <span class="ival">13612U: -4.21% (media 1/3/6/12m)</span>
+          <span class="ival">13612U: +0.02% (media 1/3/6/12m)</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×2</span>
         </div>
         <div class="det" id="det-mom13612">Media de retornos a 1/3/6/12 meses (Keller HAA). Si todos los plazos son positivos la tendencia es sólida.</div>
         <div class="irow" onclick="tog('qqqxlu')">
-          <div class="dot" style="background:#BA7517"></div>
+          <div class="dot" style="background:#3B6D11"></div>
           <span class="iname">QQQ/XLU (tipos implícitos)</span>
-          <span class="ival">QQQ vs XLU 1m: -2.6%</span>
+          <span class="ival">QQQ vs XLU 1m: +4.1%</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×2</span>
         </div>
@@ -109,7 +109,7 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
   <div class="lcard">
     <div class="lhdr">
       <span class="ltitle">Amplitud & salud interna</span>
-      <span class="lbadge" style="background:#FCEBEB;color:#791F1F">Rojo</span>
+      <span class="lbadge" style="background:#FAEEDA;color:#633806">Amarillo</span>
     </div>
     
         <div class="irow" onclick="tog('adline')">
@@ -123,7 +123,7 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
         <div class="irow" onclick="tog('nyhl')">
           <div class="dot" style="background:#BA7517"></div>
           <span class="iname">IWM/SPY (small vs large caps)</span>
-          <span class="ival">IWM vs SPY 3m: -1.1% (neutro)</span>
+          <span class="ival">IWM vs SPY 3m: -0.2% (neutro)</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×2</span>
         </div>
@@ -131,7 +131,7 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
         <div class="irow" onclick="tog('rspspy')">
           <div class="dot" style="background:#3B6D11"></div>
           <span class="iname">RSP/SPY (concentración mega-caps)</span>
-          <span class="ival">RSP vs SPY 3m: +6.2% (amplitud buena)</span>
+          <span class="ival">RSP vs SPY 3m: +7.1% (amplitud buena)</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×1</span>
         </div>
@@ -145,9 +145,9 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
         </div>
         <div class="det" id="det-breadth">Proxy del Breadth Thrust de Zweig: % ETFs alcistas pasando de <40% a >61% rápidamente. Señal de convicción institucional.</div>
         <div class="irow" onclick="tog('carlucci')">
-          <div class="dot" style="background:#A32D2D"></div>
+          <div class="dot" style="background:#BA7517"></div>
           <span class="iname">Carlucci proxy (% ETFs > SMA200)</span>
-          <span class="ival">4/10 ETFs sobre SMA200 (40%, umbral 65%)</span>
+          <span class="ival">5/10 ETFs sobre SMA200 (50%, umbral 65%)</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×2</span>
         </div>
@@ -155,7 +155,7 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
         <div class="irow" onclick="tog('fosback')">
           <div class="dot" style="background:#BA7517"></div>
           <span class="iname">Fosback proxy (dispersión sectorial)</span>
-          <span class="ival">Dispersión retornos 1m: 3.2% (moderada)</span>
+          <span class="ival">Dispersión retornos 1m: 3.1% (moderada)</span>
           <span class="isrc">cálculo</span>
           <span class="iw">×1</span>
         </div>
@@ -164,21 +164,21 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
   <div class="lcard">
     <div class="lhdr">
       <span class="ltitle">Flujos de riesgo & rotación</span>
-      <span class="lbadge" style="background:#FCEBEB;color:#791F1F">Rojo</span>
+      <span class="lbadge" style="background:#FAEEDA;color:#633806">Amarillo</span>
     </div>
     
         <div class="irow" onclick="tog('xlyxlp')">
-          <div class="dot" style="background:#A32D2D"></div>
+          <div class="dot" style="background:#BA7517"></div>
           <span class="iname">XLY/XLP (ciclo vs defensivo)</span>
-          <span class="ival">XLY vs XLP 1m: -2.4%</span>
+          <span class="ival">XLY vs XLP 1m: +1.0%</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×2</span>
         </div>
         <div class="det" id="det-xlyxlp">Consumo discrecional vs básico. Mide apetito por riesgo económico. Divergencia con el índice es señal de alerta.</div>
         <div class="irow" onclick="tog('vwo')">
-          <div class="dot" style="background:#A32D2D"></div>
+          <div class="dot" style="background:#BA7517"></div>
           <span class="iname">VWO canario emergentes</span>
-          <span class="ival">VWO 1m: -7.3% | 3m: -10.8%</span>
+          <span class="ival">VWO 1m: -2.1% | 3m: -13.9%</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×2</span>
         </div>
@@ -186,7 +186,7 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
         <div class="irow" onclick="tog('bnd')">
           <div class="dot" style="background:#3B6D11"></div>
           <span class="iname">BND canario renta fija</span>
-          <span class="ival">BND 1m: +0.7%</span>
+          <span class="ival">BND 1m: +0.4%</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×2</span>
         </div>
@@ -194,7 +194,7 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
         <div class="irow" onclick="tog('coppergold')">
           <div class="dot" style="background:#A32D2D"></div>
           <span class="iname">Copper/Gold ratio</span>
-          <span class="ival">CPER vs GLD 1m: -7.2%</span>
+          <span class="ival">CPER vs GLD 1m: -3.0%</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×2</span>
         </div>
@@ -202,7 +202,7 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
         <div class="irow" onclick="tog('tip')">
           <div class="dot" style="background:#A32D2D"></div>
           <span class="iname">TIP momentum (Keller)</span>
-          <span class="ival">TIP 13612U: -0.52% (Keller HAA)</span>
+          <span class="ival">TIP 13612U: -0.85% (Keller HAA)</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×2</span>
         </div>
@@ -211,21 +211,13 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
   <div class="lcard">
     <div class="lhdr">
       <span class="ltitle">Macro & ciclo económico</span>
-      <span class="lbadge" style="background:#FCEBEB;color:#791F1F">Rojo</span>
+      <span class="lbadge" style="background:#FAEEDA;color:#633806">Amarillo</span>
     </div>
     
-        <div class="irow" onclick="tog('yieldcurve')">
-          <div class="dot" style="background:#BA7517"></div>
-          <span class="iname">Curva 2Y-10Y USA</span>
-          <span class="ival">2Y-10Y: +0.14% (+14pb) · 11 Dec</span>
-          <span class="isrc">FRED</span>
-          <span class="iw">×2</span>
-        </div>
-        <div class="det" id="det-yieldcurve">Spread 2Y-10Y de Treasuries. Inversión precede recesiones 6-18 meses. Desinvirtiéndose = señal positiva de transición.</div>
         <div class="irow" onclick="tog('eps')">
-          <div class="dot" style="background:#A32D2D"></div>
+          <div class="dot" style="background:#BA7517"></div>
           <span class="iname">EPS proxy (momentum SPY)</span>
-          <span class="ival">Aceleración SPY: -6.4% vs media 6m (presión)</span>
+          <span class="ival">Aceleración SPY: +0.1% vs media 6m (en línea)</span>
           <span class="isrc">cálculo</span>
           <span class="iw">×2</span>
         </div>
@@ -234,21 +226,21 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
   <div class="lcard">
     <div class="lhdr">
       <span class="ltitle">Sentimiento de mercado</span>
-      <span class="lbadge" style="background:#FAEEDA;color:#633806">Amarillo</span>
+      <span class="lbadge" style="background:#EAF3DE;color:#27500A">Verde</span>
     </div>
     
         <div class="irow" onclick="tog('vix')">
-          <div class="dot" style="background:#BA7517"></div>
+          <div class="dot" style="background:#3B6D11"></div>
           <span class="iname">VIX (fear gauge)</span>
-          <span class="ival">VIX: 23.25</span>
+          <span class="ival">VIX: 17.39</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×2</span>
         </div>
         <div class="det" id="det-vix">Índice VIX: volatilidad implícita S&P 500. <18 favorable, 18-28 nerviosismo, >28 pánico (señal contraria alcista).</div>
         <div class="irow" onclick="tog('putcall')">
-          <div class="dot" style="background:#BA7517"></div>
+          <div class="dot" style="background:#3B6D11"></div>
           <span class="iname">VIX/VIX3M ratio (curva volatilidad)</span>
-          <span class="ival">VIX 23.2 / VIX3M 24.2 = 0.96 (normal)</span>
+          <span class="ival">VIX 17.4 / VIX3M 20.3 = 0.86 (contango)</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×1</span>
         </div>
@@ -256,7 +248,7 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
         <div class="irow" onclick="tog('aaii')">
           <div class="dot" style="background:#3B6D11"></div>
           <span class="iname">Fear & Greed Index (alternative.me)</span>
-          <span class="ival">Score: 7/100 · Extreme Fear (contrarian alcista)</span>
+          <span class="ival">Score: 12/100 · Extreme Fear (contrarian alcista)</span>
           <span class="isrc">Fear&Greed</span>
           <span class="iw">×1</span>
         </div>
@@ -270,8 +262,8 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
     
         <div class="irow" onclick="tog('fed')">
           <div class="dot" style="background:#A32D2D"></div>
-          <span class="iname">Fed sesgo (FRED EFFR)</span>
-          <span class="ival">Fed Funds: 4.14% · subiendo vs hace 3m → restrictivo</span>
+          <span class="iname">Fed sesgo</span>
+          <span class="ival">Warsh hawkish — posible subida 2026</span>
           <span class="isrc">FRED</span>
           <span class="iw">×2</span>
         </div>
@@ -279,19 +271,11 @@ h1{font-size:18px;font-weight:600;margin-bottom:2px}
         <div class="irow" onclick="tog('dxy')">
           <div class="dot" style="background:#A32D2D"></div>
           <span class="iname">DXY proxy (UUP)</span>
-          <span class="ival">UUP 1m: +2.8%</span>
+          <span class="ival">UUP 1m: +2.9%</span>
           <span class="isrc">Yahoo Finance</span>
           <span class="iw">×1</span>
         </div>
         <div class="det" id="det-dxy">Proxy DXY via ETF UUP. Dólar fuerte presiona emergentes y beneficios de multinacionales americanas.</div>
-        <div class="irow" onclick="tog('hy')">
-          <div class="dot" style="background:#BA7517"></div>
-          <span class="iname">Spreads HY crédito (FRED)</span>
-          <span class="ival">HY OAS: 3.76% (376pb) · 10 Dec</span>
-          <span class="isrc">FRED</span>
-          <span class="iw">×2</span>
-        </div>
-        <div class="det" id="det-hy">ICE BofA HY OAS (FRED). Los spreads se amplían antes de que caiga la bolsa. Radar del riesgo de crédito sistémico.</div>
   </div></div>
 
 <div class="footer">
